@@ -21,7 +21,7 @@ optional arguments:
                         Path for result gif
 ```
 
-##### For quick result you cun run
+##### For quick result you can run
 
 ```bash
 python3 main.py -t "HELLO" -s ./gifs/tunnel.gif
